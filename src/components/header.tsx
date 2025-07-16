@@ -1,17 +1,71 @@
-"use client";
-
 import Link from "next/link";
 import { Menu } from "lucide-react";
 import Logo from "./logo";
 import { Button } from "./ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "./ui/sheet";
+import {
+  NavigationMenu,
+  NavigationMenuContent,
+  NavigationMenuItem,
+  NavigationMenuLink,
+  NavigationMenuList,
+  NavigationMenuTrigger,
+  navigationMenuTriggerStyle,
+} from "@/components/ui/navigation-menu";
+import Image from "next/image";
+import { cn } from "@/lib/utils";
+import React from "react";
 
 const navLinks = [
   { href: "#home", label: "Home" },
-  { href: "#services", label: "Services" },
-  { href: "#projects", label: "Projects" },
   { href: "#contact", label: "Contact" },
 ];
+
+const servicesComponents: { title: string; href: string; description: string }[] = [
+    {
+      title: "Web Development",
+      href: "#services",
+      description:
+        "Building high-performance, scalable web applications.",
+    },
+    {
+      title: "UI/UX Design",
+      href: "#services",
+      description:
+        "Creating intuitive and beautiful user interfaces.",
+    },
+    {
+      title: "Cloud Solutions",
+      href: "#services",
+      description:
+        "Cloud architecture, deployment, and management.",
+    },
+    {
+      title: "SEO Optimization",
+      href: "#services",
+      description:
+        "Improving search engine rankings and driving traffic.",
+    },
+  ]
+
+const projectsComponents: { title: string; href: string; description: string }[] = [
+{
+    title: "Corporate Website Redesign",
+    href: "#projects",
+    description: "A complete overhaul of a legacy corporate website.",
+},
+{
+    title: "E-commerce Platform",
+    href: "#projects",
+    description: "A scalable e-commerce solution with custom features.",
+},
+{
+    title: "SaaS Application",
+    href: "#projects",
+    description: "A multi-tenant SaaS application built from the ground up.",
+},
+]
+
 
 export default function Header() {
   return (
@@ -23,17 +77,74 @@ export default function Header() {
             Asbae Revamp
           </span>
         </Link>
-        <nav className="hidden gap-6 md:flex">
-          {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
-            >
-              {link.label}
-            </Link>
-          ))}
-        </nav>
+        <NavigationMenu className="hidden md:flex">
+          <NavigationMenuList>
+            {navLinks.map((link) => (
+                <NavigationMenuItem key={link.href}>
+                <Link href={link.href} legacyBehavior passHref>
+                    <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+                    {link.label}
+                    </NavigationMenuLink>
+                </Link>
+                </NavigationMenuItem>
+            ))}
+            <NavigationMenuItem>
+              <NavigationMenuTrigger>Services</NavigationMenuTrigger>
+              <NavigationMenuContent>
+                <div className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px] ">
+                    <div className="relative h-full min-h-[200px] w-full overflow-hidden rounded-md">
+                        <Image
+                            src="https://placehold.co/600x800.png"
+                            alt="Services"
+                            data-ai-hint="digital services"
+                            fill
+                            className="object-cover"
+                        />
+                    </div>
+                  <ul className="flex flex-col gap-3">
+                    {servicesComponents.map((component) => (
+                      <ListItem
+                        key={component.title}
+                        title={component.title}
+                        href={component.href}
+                      >
+                        {component.description}
+                      </ListItem>
+                    ))}
+                  </ul>
+                </div>
+              </NavigationMenuContent>
+            </NavigationMenuItem>
+            <NavigationMenuItem>
+              <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
+              <NavigationMenuContent>
+                <div className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px] ">
+                    <div className="relative h-full min-h-[200px] w-full overflow-hidden rounded-md">
+                        <Image
+                            src="https://placehold.co/600x800.png"
+                            alt="Projects"
+                            data-ai-hint="project portfolio"
+                            fill
+                            className="object-cover"
+                        />
+                    </div>
+                  <ul className="flex flex-col gap-3">
+                    {projectsComponents.map((component) => (
+                      <ListItem
+                        key={component.title}
+                        title={component.title}
+                        href={component.href}
+                      >
+                        {component.description}
+                      </ListItem>
+                    ))}
+                  </ul>
+                </div>
+              </NavigationMenuContent>
+            </NavigationMenuItem>
+          </NavigationMenuList>
+        </NavigationMenu>
+
         <div className="md:hidden">
           <Sheet>
             <SheetTrigger asChild>
@@ -51,15 +162,10 @@ export default function Header() {
                   <Logo className="h-6 w-6 text-primary" />
                   <span>Asbae Revamp</span>
                 </Link>
-                {navLinks.map((link) => (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className="w-full text-muted-foreground hover:text-foreground"
-                  >
-                    {link.label}
-                  </Link>
-                ))}
+                <Link href="#home" className="w-full text-muted-foreground hover:text-foreground">Home</Link>
+                <Link href="#services" className="w-full text-muted-foreground hover:text-foreground">Services</Link>
+                <Link href="#projects" className="w-full text-muted-foreground hover:text-foreground">Projects</Link>
+                <Link href="#contact" className="w-full text-muted-foreground hover:text-foreground">Contact</Link>
               </nav>
             </SheetContent>
           </Sheet>
@@ -68,3 +174,29 @@ export default function Header() {
     </header>
   );
 }
+
+const ListItem = React.forwardRef<
+  React.ElementRef<"a">,
+  React.ComponentPropsWithoutRef<"a">
+>(({ className, title, children, ...props }, ref) => {
+  return (
+    <li>
+      <NavigationMenuLink asChild>
+        <a
+          ref={ref}
+          className={cn(
+            "block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground",
+            className
+          )}
+          {...props}
+        >
+          <div className="text-sm font-medium leading-none">{title}</div>
+          <p className="line-clamp-2 text-sm leading-snug text-muted-foreground">
+            {children}
+          </p>
+        </a>
+      </NavigationMenuLink>
+    </li>
+  );
+});
+ListItem.displayName = "ListItem";
