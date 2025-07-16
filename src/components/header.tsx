@@ -18,11 +18,6 @@ import Image from "next/image";
 import { cn } from "@/lib/utils";
 import React from "react";
 
-const navLinks = [
-  { href: "#home", label: "Home" },
-  { href: "#contact", label: "Contact" },
-];
-
 const servicesComponents: { title: string; href: string; description: string }[] = [
     {
       title: "Web Development",
@@ -81,15 +76,13 @@ export default function Header() {
         </Link>
         <NavigationMenu className="hidden md:flex">
           <NavigationMenuList>
-            {navLinks.map((link) => (
-                <NavigationMenuItem key={link.href}>
-                <Link href={link.href} legacyBehavior passHref>
-                    <NavigationMenuLink className={navigationMenuTriggerStyle()}>
-                    {link.label}
-                    </NavigationMenuLink>
-                </Link>
-                </NavigationMenuItem>
-            ))}
+            <NavigationMenuItem>
+              <Link href="#home" legacyBehavior passHref>
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+                  Home
+                </NavigationMenuLink>
+              </Link>
+            </NavigationMenuItem>
             <NavigationMenuItem>
               <NavigationMenuTrigger>Services</NavigationMenuTrigger>
               <NavigationMenuContent>
@@ -143,6 +136,13 @@ export default function Header() {
                   </ul>
                 </div>
               </NavigationMenuContent>
+            </NavigationMenuItem>
+            <NavigationMenuItem>
+              <Link href="#contact" legacyBehavior passHref>
+                <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+                  Contact
+                </NavigationMenuLink>
+              </Link>
             </NavigationMenuItem>
           </NavigationMenuList>
         </NavigationMenu>
