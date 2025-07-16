@@ -10,7 +10,7 @@ export default function Footer() {
           <Logo className="h-8 w-8 text-primary" />
           <span className="text-lg font-semibold">Asbae Revamp</span>
         </div>
-        <nav className="flex flex-wrap items-center justify-center gap-4 md:gap-6">
+        <nav className="flex flex-wrap items-center justify-center gap-4 text-center md:gap-6">
           <Link
             href="#services"
             className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
