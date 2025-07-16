@@ -10,7 +10,7 @@ export default {
   theme: {
     extend: {
       screens: {
-        'hd': '1080px',
+        'hd': '1920px',
       },
       fontFamily: {
         body: ['Inter', 'sans-serif'],
