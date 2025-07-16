@@ -16,6 +16,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { Mail, Phone } from "lucide-react";
+import { motion } from "framer-motion";
 
 const formSchema = z.object({
   name: z.string().min(2, {
@@ -28,6 +29,18 @@ const formSchema = z.object({
     message: "Message must be at least 10 characters.",
   }),
 });
+
+const sectionVariants = {
+  hidden: { opacity: 0, y: 50 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.6,
+      ease: "easeOut",
+    },
+  },
+};
 
 export default function Contact() {
   const { toast } = useToast();
@@ -51,7 +64,14 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="w-full py-12 md:py-24 lg:py-32 bg-card">
+    <motion.section
+      id="contact"
+      className="w-full py-12 md:py-24 lg:py-32 bg-card"
+      variants={sectionVariants}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-24">
           <div className="space-y-4">
@@ -129,6 +149,6 @@ export default function Contact() {
           </Form>
         </div>
       </div>
-    </section>
+    </motion.section>
   );
 }

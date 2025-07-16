@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -9,6 +11,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Button } from "./ui/button";
+import { motion } from "framer-motion";
 
 const projects = [
   {
@@ -37,9 +40,34 @@ const projects = [
   },
 ];
 
+const sectionVariants = {
+  hidden: { opacity: 0, y: 50 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.6,
+      ease: "easeOut",
+      staggerChildren: 0.2,
+    },
+  },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
+};
+
 export default function Projects() {
   return (
-    <section id="projects" className="w-full py-12 md:py-24 lg:py-32">
+    <motion.section
+      id="projects"
+      className="w-full py-12 md:py-24 lg:py-32"
+      variants={sectionVariants}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
@@ -51,35 +79,39 @@ export default function Projects() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl items-stretch gap-8 pt-12 sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-3">
+        <motion.div
+          className="mx-auto grid max-w-5xl items-stretch gap-8 pt-12 sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-3"
+          variants={sectionVariants}
+        >
           {projects.map((project, index) => (
-            <Card
-              key={index}
-              className="flex flex-col overflow-hidden transition-all hover:scale-105 hover:shadow-2xl hover:shadow-primary/10"
-            >
-              <CardHeader className="p-0">
-                <Image
-                  src={project.image}
-                  alt={`Image for ${project.title}`}
-                  data-ai-hint={project.aiHint}
-                  width={600}
-                  height={400}
-                  className="aspect-video w-full object-cover"
-                />
-              </CardHeader>
-              <CardContent className="flex-1 p-6">
-                <CardTitle className="mb-2">{project.title}</CardTitle>
-                <CardDescription>{project.description}</CardDescription>
-              </CardContent>
-              <CardFooter className="p-6 pt-0">
-                <Button asChild variant="outline">
-                  <Link href={project.link}>View Project</Link>
-                </Button>
-              </CardFooter>
-            </Card>
+            <motion.div key={index} variants={itemVariants}>
+              <Card
+                className="flex flex-col h-full overflow-hidden transition-all hover:scale-105 hover:shadow-2xl hover:shadow-primary/10"
+              >
+                <CardHeader className="p-0">
+                  <Image
+                    src={project.image}
+                    alt={`Image for ${project.title}`}
+                    data-ai-hint={project.aiHint}
+                    width={600}
+                    height={400}
+                    className="aspect-video w-full object-cover"
+                  />
+                </CardHeader>
+                <CardContent className="flex-1 p-6">
+                  <CardTitle className="mb-2">{project.title}</CardTitle>
+                  <CardDescription>{project.description}</CardDescription>
+                </CardContent>
+                <CardFooter className="p-6 pt-0">
+                  <Button asChild variant="outline">
+                    <Link href={project.link}>View Project</Link>
+                  </Button>
+                </CardFooter>
+              </Card>
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
       </div>
-    </section>
+    </motion.section>
   );
 }

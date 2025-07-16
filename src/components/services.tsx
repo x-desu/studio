@@ -1,5 +1,8 @@
+"use client";
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Code, Palette, Cloud, TrendingUp } from "lucide-react";
+import { motion } from "framer-motion";
 
 const services = [
   {
@@ -28,9 +31,34 @@ const services = [
   },
 ];
 
+const sectionVariants = {
+  hidden: { opacity: 0, y: 50 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.6,
+      ease: "easeOut",
+      staggerChildren: 0.2,
+    },
+  },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
+};
+
 export default function Services() {
   return (
-    <section id="services" className="w-full py-12 md:py-24 lg:py-32 bg-card">
+    <motion.section
+      id="services"
+      className="w-full py-12 md:py-24 lg:py-32 bg-card"
+      variants={sectionVariants}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
@@ -44,23 +72,27 @@ export default function Services() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-sm items-stretch gap-8 pt-12 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-4">
+        <motion.div
+          className="mx-auto grid max-w-sm items-stretch gap-8 pt-12 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-4"
+          variants={sectionVariants}
+        >
           {services.map((service, index) => (
-            <Card
-              key={index}
-              className="flex flex-col border-transparent bg-background/50 shadow-lg transition-transform duration-300 hover:-translate-y-2"
-            >
-              <CardHeader className="flex flex-col items-center text-center">
-                {service.icon}
-                <CardTitle className="mt-4">{service.title}</CardTitle>
-              </CardHeader>
-              <CardContent className="flex-1 text-center text-sm text-muted-foreground">
-                {service.description}
-              </CardContent>
-            </Card>
+            <motion.div key={index} variants={itemVariants}>
+              <Card
+                className="flex flex-col h-full border-transparent bg-background/50 shadow-lg transition-transform duration-300 hover:-translate-y-2"
+              >
+                <CardHeader className="flex flex-col items-center text-center">
+                  {service.icon}
+                  <CardTitle className="mt-4">{service.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="flex-1 text-center text-sm text-muted-foreground">
+                  {service.description}
+                </CardContent>
+              </Card>
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
       </div>
-    </section>
+    </motion.section>
   );
 }
