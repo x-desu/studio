@@ -1,3 +1,4 @@
+
 "use client";
 
 import React from "react";
@@ -94,55 +95,55 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                    <div className="grid w-full max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
-                        <ul className="grid grid-cols-2 gap-4">
-                          {servicesComponents.map((component) => (
-                            <ListItem
-                              key={component.title}
-                              title={component.title}
-                              href={component.href}
-                            >
-                              {component.description}
-                            </ListItem>
-                          ))}
-                        </ul>
-                        <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                          <Image
-                            src="https://placehold.co/800x600.png"
-                            alt="Services"
-                            data-ai-hint="digital services"
-                            fill
-                            className="object-cover"
-                          />
-                        </div>
-                      </div>
+                  <div className="grid w-full max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                    <ul className="grid grid-cols-2 gap-4">
+                      {servicesComponents.map((component) => (
+                        <ListItem
+                          key={component.title}
+                          title={component.title}
+                          href={component.href}
+                        >
+                          {component.description}
+                        </ListItem>
+                      ))}
+                    </ul>
+                    <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                      <Image
+                        src="https://placehold.co/800x600.png"
+                        alt="Services"
+                        data-ai-hint="digital services"
+                        fill
+                        className="object-cover"
+                      />
+                    </div>
+                  </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                      <div className="grid w-full max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
-                        <ul className="grid grid-cols-2 gap-4">
-                          {projectsComponents.map((component) => (
-                            <ListItem
-                              key={component.title}
-                              title={component.title}
-                              href={component.href}
-                            >
-                              {component.description}
-                            </ListItem>
-                          ))}
-                        </ul>
-                         <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                          <Image
-                            src="https://placehold.co/800x600.png"
-                            alt="Projects"
-                            data-ai-hint="project portfolio"
-                            fill
-                            className="object-cover"
-                          />
-                        </div>
-                      </div>
+                  <div className="grid w-full max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                    <ul className="grid grid-cols-2 gap-4">
+                      {projectsComponents.map((component) => (
+                        <ListItem
+                          key={component.title}
+                          title={component.title}
+                          href={component.href}
+                        >
+                          {component.description}
+                        </ListItem>
+                      ))}
+                    </ul>
+                      <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                      <Image
+                        src="https://placehold.co/800x600.png"
+                        alt="Projects"
+                        data-ai-hint="project portfolio"
+                        fill
+                        className="object-cover"
+                      />
+                    </div>
+                  </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
