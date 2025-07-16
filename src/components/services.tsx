@@ -1,0 +1,66 @@
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Code, Palette, Cloud, TrendingUp } from "lucide-react";
+
+const services = [
+  {
+    icon: <Code className="h-10 w-10 text-primary" />,
+    title: "Web Development",
+    description:
+      "We build high-performance, scalable web applications using the latest technologies. From front-end to back-end, we've got you covered.",
+  },
+  {
+    icon: <Palette className="h-10 w-10 text-primary" />,
+    title: "UI/UX Design",
+    description:
+      "Our design team creates intuitive and beautiful user interfaces that provide an exceptional user experience, driving engagement and satisfaction.",
+  },
+  {
+    icon: <Cloud className="h-10 w-10 text-primary" />,
+    title: "Cloud Solutions",
+    description:
+      "Leverage the power of the cloud with our architecture, deployment, and management services for platforms like AWS, Google Cloud, and Azure.",
+  },
+  {
+    icon: <TrendingUp className="h-10 w-10 text-primary" />,
+    title: "SEO Optimization",
+    description:
+      "Increase your visibility on search engines. We provide comprehensive SEO strategies to improve rankings and drive organic traffic.",
+  },
+];
+
+export default function Services() {
+  return (
+    <section id="services" className="w-full py-12 md:py-24 lg:py-32 bg-card">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="flex flex-col items-center justify-center space-y-4 text-center">
+          <div className="space-y-2">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
+              What We Do
+            </h2>
+            <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+              We offer a range of services to help your business succeed in the
+              digital world. Our team is dedicated to delivering quality and
+              innovation.
+            </p>
+          </div>
+        </div>
+        <div className="mx-auto grid max-w-sm items-start gap-8 pt-12 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-4">
+          {services.map((service, index) => (
+            <Card
+              key={index}
+              className="border-transparent bg-background/50 shadow-lg transition-transform duration-300 hover:-translate-y-2"
+            >
+              <CardHeader className="flex flex-col items-center text-center">
+                {service.icon}
+                <CardTitle className="mt-4">{service.title}</CardTitle>
+              </CardHeader>
+              <CardContent className="text-center text-sm text-muted-foreground">
+                {service.description}
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
