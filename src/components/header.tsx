@@ -94,8 +94,21 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="w-full p-6 lg:w-[800px] xl:w-[1000px]">
-                    <div className="grid w-full gap-6 bg-card p-6 md:grid-cols-[.75fr_1fr] rounded-lg">
+                  <div className="w-full p-4 md:hidden">
+                     <ul className="grid grid-cols-1 gap-3">
+                      {servicesComponents.map((component) => (
+                        <ListItem
+                          key={component.title}
+                          title={component.title}
+                          href={component.href}
+                        >
+                          {component.description}
+                        </ListItem>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="hidden p-4 md:block md:w-[600px] lg:w-[800px] xl:w-[1000px]">
+                    <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
                       <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
                         <Image
                           src="https://placehold.co/600x800.png"
@@ -123,8 +136,21 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="w-full p-6 lg:w-[800px] xl:w-[1000px]">
-                    <div className="grid w-full gap-6 bg-card p-6 md:grid-cols-[.75fr_1fr] rounded-lg">
+                  <div className="w-full p-4 md:hidden">
+                    <ul className="grid grid-cols-1 gap-3">
+                      {projectsComponents.map((component) => (
+                        <ListItem
+                          key={component.title}
+                          title={component.title}
+                          href={component.href}
+                        >
+                          {component.description}
+                        </ListItem>
+                      ))}
+                    </ul>
+                   </div>
+                  <div className="hidden p-4 md:block md:w-[600px] lg:w-[800px] xl:w-[1000px]">
+                    <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
                       <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
                         <Image
                           src="https://placehold.co/600x800.png"
