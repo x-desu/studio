@@ -81,7 +81,7 @@ export default function Header() {
           </span>
         </Link>
         
-        <div className="hidden flex-1 justify-center lg:flex">
+        <div className="hidden flex-1 items-center justify-center lg:flex">
           <NavigationMenu>
             <NavigationMenuList>
               <NavigationMenuItem>
@@ -94,41 +94,33 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="w-full p-4 md:hidden">
-                     <ul className="grid grid-cols-1 gap-3">
-                      {servicesComponents.map((component) => (
-                        <ListItem
-                          key={component.title}
-                          title={component.title}
-                          href={component.href}
-                        >
-                          {component.description}
-                        </ListItem>
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="hidden w-[600px] p-4 md:w-[700px] lg:grid lg:w-[900px]">
-                    <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
-                      <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                        <Image
-                          src="https://placehold.co/600x800.png"
-                          alt="Services"
-                          data-ai-hint="digital services"
-                          fill
-                          className="object-cover"
-                        />
+                  <div className="absolute left-0 top-0 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+                    <div className="container mx-auto max-w-7xl p-4">
+                      {/* Desktop Layout */}
+                      <div className="hidden w-full p-4 md:w-[700px] lg:grid lg:w-full">
+                        <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
+                          <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                            <Image
+                              src="https://placehold.co/600x800.png"
+                              alt="Services"
+                              data-ai-hint="digital services"
+                              fill
+                              className="object-cover"
+                            />
+                          </div>
+                          <ul className="grid grid-cols-2 gap-4">
+                            {servicesComponents.map((component) => (
+                              <ListItem
+                                key={component.title}
+                                title={component.title}
+                                href={component.href}
+                              >
+                                {component.description}
+                              </ListItem>
+                            ))}
+                          </ul>
+                        </div>
                       </div>
-                      <ul className="grid grid-cols-2 gap-4">
-                        {servicesComponents.map((component) => (
-                          <ListItem
-                            key={component.title}
-                            title={component.title}
-                            href={component.href}
-                          >
-                            {component.description}
-                          </ListItem>
-                        ))}
-                      </ul>
                     </div>
                   </div>
                 </NavigationMenuContent>
@@ -136,41 +128,33 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="w-full p-4 md:hidden">
-                    <ul className="grid grid-cols-1 gap-3">
-                      {projectsComponents.map((component) => (
-                        <ListItem
-                          key={component.title}
-                          title={component.title}
-                          href={component.href}
-                        >
-                          {component.description}
-                        </ListItem>
-                      ))}
-                    </ul>
-                   </div>
-                   <div className="hidden w-[600px] p-4 md:w-[700px] lg:grid lg:w-[900px]">
-                    <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
-                      <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                        <Image
-                          src="https://placehold.co/600x800.png"
-                          alt="Projects"
-                          data-ai-hint="project portfolio"
-                          fill
-                          className="object-cover"
-                        />
+                   <div className="absolute left-0 top-0 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+                    <div className="container mx-auto max-w-7xl p-4">
+                      {/* Desktop Layout */}
+                      <div className="hidden w-full p-4 md:w-[700px] lg:grid lg:w-full">
+                        <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
+                          <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                            <Image
+                              src="https://placehold.co/600x800.png"
+                              alt="Projects"
+                              data-ai-hint="project portfolio"
+                              fill
+                              className="object-cover"
+                            />
+                          </div>
+                          <ul className="grid grid-cols-2 gap-4">
+                            {projectsComponents.map((component) => (
+                              <ListItem
+                                key={component.title}
+                                title={component.title}
+                                href={component.href}
+                              >
+                                {component.description}
+                              </ListItem>
+                            ))}
+                          </ul>
+                        </div>
                       </div>
-                      <ul className="grid grid-cols-2 gap-4">
-                        {projectsComponents.map((component) => (
-                          <ListItem
-                            key={component.title}
-                            title={component.title}
-                            href={component.href}
-                          >
-                            {component.description}
-                          </ListItem>
-                        ))}
-                      </ul>
                     </div>
                   </div>
                 </NavigationMenuContent>
