@@ -81,7 +81,7 @@ export default function Header() {
           </span>
         </Link>
         
-        <div className="hidden flex-1 items-center justify-start lg:flex">
+        <div className="hidden flex-1 items-center justify-center lg:flex">
           <NavigationMenu>
             <NavigationMenuList>
               <NavigationMenuItem>
@@ -94,7 +94,7 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                    <div className="grid w-[90vw] max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                    <div className="grid w-full max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
                         <ul className="grid grid-cols-2 gap-4">
                           {servicesComponents.map((component) => (
                             <ListItem
@@ -121,7 +121,7 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                      <div className="grid w-[90vw] max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                      <div className="grid w-full max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
                         <ul className="grid grid-cols-2 gap-4">
                           {projectsComponents.map((component) => (
                             <ListItem
