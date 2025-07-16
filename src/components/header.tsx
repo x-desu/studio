@@ -95,7 +95,7 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="grid w-full max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                  <div className="w-[90vw] max-w-screen-xl p-6 md:w-[600px] lg:w-[800px] lg:grid lg:grid-cols-[1fr_0.75fr] lg:gap-6">
                     <ul className="grid grid-cols-2 gap-4">
                       {servicesComponents.map((component) => (
                         <ListItem
@@ -107,7 +107,7 @@ export default function Header() {
                         </ListItem>
                       ))}
                     </ul>
-                    <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                    <div className="relative mt-4 h-full min-h-[200px] w-full overflow-hidden rounded-xl lg:mt-0 lg:min-h-[300px]">
                       <Image
                         src="https://placehold.co/800x600.png"
                         alt="Services"
@@ -122,7 +122,7 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="grid w-full max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                  <div className="w-[90vw] max-w-screen-xl p-6 md:w-[600px] lg:w-[800px] lg:grid lg:grid-cols-[1fr_0.75fr] lg:gap-6">
                     <ul className="grid grid-cols-2 gap-4">
                       {projectsComponents.map((component) => (
                         <ListItem
@@ -134,7 +134,7 @@ export default function Header() {
                         </ListItem>
                       ))}
                     </ul>
-                      <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                      <div className="relative mt-4 h-full min-h-[200px] w-full overflow-hidden rounded-xl lg:mt-0 lg:min-h-[300px]">
                       <Image
                         src="https://placehold.co/800x600.png"
                         alt="Projects"
