@@ -94,10 +94,8 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="absolute left-0 top-0 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-                    <div className="container mx-auto max-w-7xl p-4">
-                      {/* Desktop Layout */}
-                      <div className="hidden w-full p-4 md:w-[700px] lg:grid lg:w-full">
+                  <div className="left-0 top-0 w-full bg-transparent">
+                      <div className="mx-auto w-full max-w-7xl p-4">
                         <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
                           <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
                             <Image
@@ -121,17 +119,14 @@ export default function Header() {
                           </ul>
                         </div>
                       </div>
-                    </div>
                   </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                   <div className="absolute left-0 top-0 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-                    <div className="container mx-auto max-w-7xl p-4">
-                      {/* Desktop Layout */}
-                      <div className="hidden w-full p-4 md:w-[700px] lg:grid lg:w-full">
+                   <div className="left-0 top-0 w-full bg-transparent">
+                    <div className="mx-auto w-full max-w-7xl p-4">
                         <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
                           <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
                             <Image
@@ -155,7 +150,6 @@ export default function Header() {
                           </ul>
                         </div>
                       </div>
-                    </div>
                   </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
