@@ -82,7 +82,7 @@ export default function Header() {
           </span>
         </Link>
         
-        <div className="hidden flex-1 items-center justify-center lg:flex">
+        <div className="hidden flex-1 items-center justify-center hd:flex">
           <NavigationMenu>
             <NavigationMenuList>
               <NavigationMenuItem>
@@ -158,7 +158,7 @@ export default function Header() {
         </div>
 
 
-        <div className="lg:hidden">
+        <div className="hd:hidden">
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
