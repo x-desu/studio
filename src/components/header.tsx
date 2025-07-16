@@ -95,7 +95,7 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="w-[90vw] max-w-screen-xl p-6 md:w-[600px] lg:w-[800px] lg:grid lg:grid-cols-[1fr_0.75fr] lg:gap-6">
+                  <div className="p-6 md:w-[600px] lg:w-[800px] lg:grid lg:grid-cols-[1fr_0.75fr] lg:gap-6">
                     <ul className="grid grid-cols-2 gap-4">
                       {servicesComponents.map((component) => (
                         <ListItem
@@ -122,7 +122,7 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="w-[90vw] max-w-screen-xl p-6 md:w-[600px] lg:w-[800px] lg:grid lg:grid-cols-[1fr_0.75fr] lg:gap-6">
+                  <div className="p-6 md:w-[600px] lg:w-[800px] lg:grid lg:grid-cols-[1fr_0.75fr] lg:gap-6">
                     <ul className="grid grid-cols-2 gap-4">
                       {projectsComponents.map((component) => (
                         <ListItem
