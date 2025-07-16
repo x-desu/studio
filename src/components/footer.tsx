@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container mx-auto flex flex-col items-center justify-between gap-6 px-4 py-8 md:flex-row md:px-6">
         <div className="flex items-center gap-2">
           <Logo className="h-8 w-8 text-primary" />
-          <span className="text-lg font-semibold">Asbae Revamp</span>
+          <span className="text-lg font-semibold">Asbae</span>
         </div>
         <nav className="flex flex-wrap items-center justify-center gap-4 text-center md:gap-6">
           <Link
@@ -44,7 +44,7 @@ export default function Footer() {
       </div>
       <div className="border-t">
         <div className="container mx-auto px-4 py-4 text-center text-sm text-muted-foreground md:px-6">
-          © {new Date().getFullYear()} Asbae Revamp. All rights reserved.
+          © {new Date().getFullYear()} Asbae. All rights reserved.
         </div>
       </div>
     </footer>

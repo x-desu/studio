@@ -78,7 +78,7 @@ export default function Header() {
         <Link href="#home" className="mr-6 flex items-center space-x-2">
           <Logo className="h-6 w-6 text-primary" />
           <span className="hidden font-bold sm:inline-block">
-            Asbae Revamp
+            Asbae
           </span>
         </Link>
         
@@ -173,7 +173,7 @@ export default function Header() {
                   className="flex items-center gap-2 text-lg font-semibold"
                 >
                   <Logo className="h-6 w-6 text-primary" />
-                  <span>Asbae Revamp</span>
+                  <span>Asbae</span>
                 </Link>
                 <Link href="#home" className="w-full text-muted-foreground hover:text-foreground">Home</Link>
                 <Link href="#services" className="w-full text-muted-foreground hover:text-foreground">Services</Link>
