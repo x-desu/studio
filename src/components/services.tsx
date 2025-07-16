@@ -44,17 +44,17 @@ export default function Services() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-sm items-start gap-8 pt-12 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-4">
+        <div className="mx-auto grid max-w-sm items-stretch gap-8 pt-12 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-4">
           {services.map((service, index) => (
             <Card
               key={index}
-              className="border-transparent bg-background/50 shadow-lg transition-transform duration-300 hover:-translate-y-2"
+              className="flex flex-col border-transparent bg-background/50 shadow-lg transition-transform duration-300 hover:-translate-y-2"
             >
               <CardHeader className="flex flex-col items-center text-center">
                 {service.icon}
                 <CardTitle className="mt-4">{service.title}</CardTitle>
               </CardHeader>
-              <CardContent className="text-center text-sm text-muted-foreground">
+              <CardContent className="flex-1 text-center text-sm text-muted-foreground">
                 {service.description}
               </CardContent>
             </Card>

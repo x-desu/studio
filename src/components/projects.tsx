@@ -51,11 +51,11 @@ export default function Projects() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-8 pt-12 sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-3">
+        <div className="mx-auto grid max-w-5xl items-stretch gap-8 pt-12 sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-3">
           {projects.map((project, index) => (
             <Card
               key={index}
-              className="overflow-hidden transition-all hover:scale-105 hover:shadow-2xl hover:shadow-primary/10"
+              className="flex flex-col overflow-hidden transition-all hover:scale-105 hover:shadow-2xl hover:shadow-primary/10"
             >
               <CardHeader className="p-0">
                 <Image
@@ -67,7 +67,7 @@ export default function Projects() {
                   className="aspect-video w-full object-cover"
                 />
               </CardHeader>
-              <CardContent className="p-6">
+              <CardContent className="flex-1 p-6">
                 <CardTitle className="mb-2">{project.title}</CardTitle>
                 <CardDescription>{project.description}</CardDescription>
               </CardContent>

@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative h-[80vh] min-h-[600px] w-full flex items-center justify-center text-center text-white -mx-4 md:-mx-6"
+      className="relative h-[80vh] min-h-[600px] w-full flex items-center justify-center text-center text-white"
     >
       <Image
         src="https://placehold.co/1920x1080.png"
