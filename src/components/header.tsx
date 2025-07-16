@@ -86,8 +86,8 @@ export default function Header() {
             <NavigationMenuItem>
               <NavigationMenuTrigger>Services</NavigationMenuTrigger>
               <NavigationMenuContent>
-                <div className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px] ">
-                    <div className="relative h-full min-h-[200px] w-full overflow-hidden rounded-md">
+                <div className="grid w-full grid-cols-1 gap-6 p-6 md:grid-cols-[1fr_2fr]">
+                    <div className="relative h-full min-h-[250px] w-full overflow-hidden rounded-md">
                         <Image
                             src="https://placehold.co/600x800.png"
                             alt="Services"
@@ -96,7 +96,7 @@ export default function Header() {
                             className="object-cover"
                         />
                     </div>
-                  <ul className="flex flex-col gap-3">
+                  <ul className="grid grid-cols-2 gap-4">
                     {servicesComponents.map((component) => (
                       <ListItem
                         key={component.title}
@@ -113,8 +113,8 @@ export default function Header() {
             <NavigationMenuItem>
               <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
               <NavigationMenuContent>
-                <div className="grid w-[400px] gap-3 p-4 md:w-[500px] md:grid-cols-2 lg:w-[600px] ">
-                    <div className="relative h-full min-h-[200px] w-full overflow-hidden rounded-md">
+                <div className="grid w-full grid-cols-1 gap-6 p-6 md:grid-cols-[1fr_2fr]">
+                    <div className="relative h-full min-h-[250px] w-full overflow-hidden rounded-md">
                         <Image
                             src="https://placehold.co/600x800.png"
                             alt="Projects"
@@ -123,7 +123,7 @@ export default function Header() {
                             className="object-cover"
                         />
                     </div>
-                  <ul className="flex flex-col gap-3">
+                  <ul className="grid grid-cols-2 gap-4">
                     {projectsComponents.map((component) => (
                       <ListItem
                         key={component.title}
