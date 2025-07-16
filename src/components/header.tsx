@@ -81,9 +81,9 @@ export default function Header() {
           </span>
         </Link>
         
-        <div className="hidden flex-1 items-center justify-start md:flex">
+        <div className="hidden flex-1 items-center justify-start lg:flex">
           <NavigationMenu>
-            <NavigationMenuList data-radix-viewport-width="100vw">
+            <NavigationMenuList>
               <NavigationMenuItem>
                 <Link href="#home" legacyBehavior passHref>
                   <NavigationMenuLink className={navigationMenuTriggerStyle()}>
@@ -93,9 +93,8 @@ export default function Header() {
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
-                <NavigationMenuContent className="left-0 top-0 w-full">
-                  <div className="container mx-auto max-w-7xl">
-                      <div className="grid w-full gap-6 rounded-lg bg-card p-6 shadow-lg sm:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                <NavigationMenuContent>
+                    <div className="grid w-[90vw] max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
                         <ul className="grid grid-cols-2 gap-4">
                           {servicesComponents.map((component) => (
                             <ListItem
@@ -117,14 +116,12 @@ export default function Header() {
                           />
                         </div>
                       </div>
-                  </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
-                <NavigationMenuContent className="left-0 top-0 w-full">
-                  <div className="container mx-auto max-w-7xl">
-                      <div className="grid w-full gap-6 rounded-lg bg-card p-6 shadow-lg sm:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                <NavigationMenuContent>
+                      <div className="grid w-[90vw] max-w-screen-xl gap-6 rounded-lg bg-card p-6 shadow-lg md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
                         <ul className="grid grid-cols-2 gap-4">
                           {projectsComponents.map((component) => (
                             <ListItem
@@ -146,7 +143,6 @@ export default function Header() {
                           />
                         </div>
                       </div>
-                    </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
@@ -161,7 +157,7 @@ export default function Header() {
         </div>
 
 
-        <div className="md:hidden">
+        <div className="lg:hidden">
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
