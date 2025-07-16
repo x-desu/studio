@@ -94,7 +94,7 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="grid w-full max-w-screen-xl gap-6 bg-card p-6 md:grid-cols-[.75fr_1fr]">
+                  <div className="grid w-full gap-6 bg-card p-6 md:w-[600px] lg:w-[800px] md:grid-cols-[.75fr_1fr] rounded-lg">
                     <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
                       <Image
                         src="https://placehold.co/600x800.png"
@@ -121,7 +121,7 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="grid w-full max-w-screen-xl gap-6 bg-card p-6 md:grid-cols-[.75fr_1fr]">
+                  <div className="grid w-full gap-6 bg-card p-6 md:w-[600px] lg:w-[800px] md:grid-cols-[.75fr_1fr] rounded-lg">
                     <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
                       <Image
                         src="https://placehold.co/600x800.png"
