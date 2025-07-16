@@ -81,7 +81,7 @@ export default function Header() {
           </span>
         </Link>
         
-        <div className="hidden flex-1 justify-center md:flex">
+        <div className="hidden flex-1 justify-center lg:flex">
           <NavigationMenu>
             <NavigationMenuList>
               <NavigationMenuItem>
@@ -107,7 +107,7 @@ export default function Header() {
                       ))}
                     </ul>
                   </div>
-                  <div className="hidden p-4 md:block md:w-[600px] lg:w-[800px] xl:w-[1000px]">
+                  <div className="hidden w-[600px] p-4 md:w-[700px] lg:grid lg:w-[900px]">
                     <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
                       <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
                         <Image
@@ -149,7 +149,7 @@ export default function Header() {
                       ))}
                     </ul>
                    </div>
-                  <div className="hidden p-4 md:block md:w-[600px] lg:w-[800px] xl:w-[1000px]">
+                   <div className="hidden w-[600px] p-4 md:w-[700px] lg:grid lg:w-[900px]">
                     <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
                       <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
                         <Image
@@ -187,7 +187,7 @@ export default function Header() {
         </div>
 
 
-        <div className="md:hidden">
+        <div className="lg:hidden">
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
