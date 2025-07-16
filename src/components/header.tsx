@@ -76,7 +76,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-6">
         <Link href="#home" className="mr-6 flex items-center space-x-2">
-          <Logo className="h-6 w-6 text-primary" />
+          <Logo className="h-8 w-8" />
           <span className="hidden font-bold sm:inline-block">
             Asbae
           </span>
@@ -172,7 +172,7 @@ export default function Header() {
                   href="#home"
                   className="flex items-center gap-2 text-lg font-semibold"
                 >
-                  <Logo className="h-6 w-6 text-primary" />
+                  <Logo className="h-8 w-8" />
                   <span>Asbae</span>
                 </Link>
                 <Link href="#home" className="w-full text-muted-foreground hover:text-foreground">Home</Link>

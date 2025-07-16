@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="w-full bg-card text-card-foreground">
       <div className="container mx-auto flex flex-col items-center justify-between gap-6 px-4 py-8 md:flex-row md:px-6">
         <div className="flex items-center gap-2">
-          <Logo className="h-8 w-8 text-primary" />
+          <Logo className="h-8 w-8" />
           <span className="text-lg font-semibold">Asbae</span>
         </div>
         <nav className="flex flex-wrap items-center justify-center gap-4 text-center md:gap-6">
