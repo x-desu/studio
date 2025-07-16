@@ -79,78 +79,82 @@ export default function Header() {
             Asbae Revamp
           </span>
         </Link>
-        <NavigationMenu className="hidden md:flex">
-          <NavigationMenuList>
-            <NavigationMenuItem>
-              <Link href="#home" legacyBehavior passHref>
-                <NavigationMenuLink className={navigationMenuTriggerStyle()}>
-                  Home
-                </NavigationMenuLink>
-              </Link>
-            </NavigationMenuItem>
-            <NavigationMenuItem>
-              <NavigationMenuTrigger>Services</NavigationMenuTrigger>
-              <NavigationMenuContent>
-                  <div className="grid w-[600px] grid-cols-[.75fr_1fr] gap-6 p-6 md:w-[700px] lg:w-[800px]">
-                      <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                          <Image
-                              src="https://placehold.co/600x800.png"
-                              alt="Services"
-                              data-ai-hint="digital services"
-                              fill
-                              className="object-cover"
-                          />
-                      </div>
-                  <ul className="grid grid-cols-2 gap-4">
-                      {servicesComponents.map((component) => (
-                      <ListItem
-                          key={component.title}
-                          title={component.title}
-                          href={component.href}
-                      >
-                          {component.description}
-                      </ListItem>
-                      ))}
-                  </ul>
-                  </div>
-              </NavigationMenuContent>
-            </NavigationMenuItem>
-            <NavigationMenuItem>
-              <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
-              <NavigationMenuContent>
-                  <div className="grid w-[600px] grid-cols-[.75fr_1fr] gap-6 p-6 md:w-[700px] lg:w-[800px]">
-                      <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                          <Image
-                              src="https://placehold.co/600x800.png"
-                              alt="Projects"
-                              data-ai-hint="project portfolio"
-                              fill
-                              className="object-cover"
-                          />
-                      </div>
-                  <ul className="grid grid-cols-2 gap-4">
-                      {projectsComponents.map((component) => (
-                      <ListItem
-                          key={component.title}
-                          title={component.title}
-                          href={component.href}
-                      >
-                          {component.description}
-                      </ListItem>
-                      ))}
-                  </ul>
-                  </div>
-              </NavigationMenuContent>
-            </NavigationMenuItem>
-            <NavigationMenuItem>
-              <Link href="#contact" legacyBehavior passHref>
-                <NavigationMenuLink className={navigationMenuTriggerStyle()}>
-                  Contact
-                </NavigationMenuLink>
-              </Link>
-            </NavigationMenuItem>
-          </NavigationMenuList>
-        </NavigationMenu>
+        
+        <div className="hidden md:flex flex-1 justify-center">
+            <NavigationMenu>
+            <NavigationMenuList>
+                <NavigationMenuItem>
+                <Link href="#home" legacyBehavior passHref>
+                    <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+                    Home
+                    </NavigationMenuLink>
+                </Link>
+                </NavigationMenuItem>
+                <NavigationMenuItem>
+                <NavigationMenuTrigger>Services</NavigationMenuTrigger>
+                <NavigationMenuContent>
+                    <div className="grid w-[600px] grid-cols-[.75fr_1fr] gap-6 p-6 md:w-[700px] lg:w-[800px]">
+                        <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                            <Image
+                                src="https://placehold.co/600x800.png"
+                                alt="Services"
+                                data-ai-hint="digital services"
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                    <ul className="grid grid-cols-2 gap-4">
+                        {servicesComponents.map((component) => (
+                        <ListItem
+                            key={component.title}
+                            title={component.title}
+                            href={component.href}
+                        >
+                            {component.description}
+                        </ListItem>
+                        ))}
+                    </ul>
+                    </div>
+                </NavigationMenuContent>
+                </NavigationMenuItem>
+                <NavigationMenuItem>
+                <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
+                <NavigationMenuContent>
+                    <div className="grid w-[600px] grid-cols-[.75fr_1fr] gap-6 p-6 md:w-[700px] lg:w-[800px]">
+                        <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                            <Image
+                                src="https://placehold.co/600x800.png"
+                                alt="Projects"
+                                data-ai-hint="project portfolio"
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                    <ul className="grid grid-cols-2 gap-4">
+                        {projectsComponents.map((component) => (
+                        <ListItem
+                            key={component.title}
+                            title={component.title}
+                            href={component.href}
+                        >
+                            {component.description}
+                        </ListItem>
+                        ))}
+                    </ul>
+                    </div>
+                </NavigationMenuContent>
+                </NavigationMenuItem>
+                <NavigationMenuItem>
+                <Link href="#contact" legacyBehavior passHref>
+                    <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+                    Contact
+                    </NavigationMenuLink>
+                </Link>
+                </NavigationMenuItem>
+            </NavigationMenuList>
+            </NavigationMenu>
+        </div>
+
 
         <div className="md:hidden">
           <Sheet>
