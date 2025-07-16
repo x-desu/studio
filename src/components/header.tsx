@@ -80,17 +80,17 @@ export default function Header() {
           </span>
         </Link>
         
-        <div className="hidden md:flex flex-1 justify-center">
-            <NavigationMenu>
+        <div className="hidden flex-1 justify-center md:flex">
+          <NavigationMenu>
             <NavigationMenuList>
-                <NavigationMenuItem>
+              <NavigationMenuItem>
                 <Link href="#home" legacyBehavior passHref>
-                    <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>
                     Home
-                    </NavigationMenuLink>
+                  </NavigationMenuLink>
                 </Link>
-                </NavigationMenuItem>
-                <NavigationMenuItem>
+              </NavigationMenuItem>
+              <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
                     <div className="grid w-[600px] grid-cols-[.75fr_1fr] gap-6 p-6 md:w-[700px] lg:w-[800px]">
@@ -116,8 +116,8 @@ export default function Header() {
                     </ul>
                     </div>
                 </NavigationMenuContent>
-                </NavigationMenuItem>
-                <NavigationMenuItem>
+              </NavigationMenuItem>
+              <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
                     <div className="grid w-[600px] grid-cols-[.75fr_1fr] gap-6 p-6 md:w-[700px] lg:w-[800px]">
@@ -143,16 +143,16 @@ export default function Header() {
                     </ul>
                     </div>
                 </NavigationMenuContent>
-                </NavigationMenuItem>
-                <NavigationMenuItem>
+              </NavigationMenuItem>
+              <NavigationMenuItem>
                 <Link href="#contact" legacyBehavior passHref>
-                    <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>
                     Contact
-                    </NavigationMenuLink>
+                  </NavigationMenuLink>
                 </Link>
-                </NavigationMenuItem>
+              </NavigationMenuItem>
             </NavigationMenuList>
-            </NavigationMenu>
+          </NavigationMenu>
         </div>
 
 
