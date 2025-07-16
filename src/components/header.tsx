@@ -94,54 +94,58 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="grid w-full gap-6 bg-card p-6 md:w-[600px] lg:w-[800px] md:grid-cols-[.75fr_1fr] rounded-lg">
-                    <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                      <Image
-                        src="https://placehold.co/600x800.png"
-                        alt="Services"
-                        data-ai-hint="digital services"
-                        fill
-                        className="object-cover"
-                      />
+                  <div className="w-full p-6 lg:w-[800px] xl:w-[1000px]">
+                    <div className="grid w-full gap-6 bg-card p-6 md:grid-cols-[.75fr_1fr] rounded-lg">
+                      <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                        <Image
+                          src="https://placehold.co/600x800.png"
+                          alt="Services"
+                          data-ai-hint="digital services"
+                          fill
+                          className="object-cover"
+                        />
+                      </div>
+                      <ul className="grid grid-cols-2 gap-4">
+                        {servicesComponents.map((component) => (
+                          <ListItem
+                            key={component.title}
+                            title={component.title}
+                            href={component.href}
+                          >
+                            {component.description}
+                          </ListItem>
+                        ))}
+                      </ul>
                     </div>
-                    <ul className="grid grid-cols-2 gap-4">
-                      {servicesComponents.map((component) => (
-                        <ListItem
-                          key={component.title}
-                          title={component.title}
-                          href={component.href}
-                        >
-                          {component.description}
-                        </ListItem>
-                      ))}
-                    </ul>
                   </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                  <div className="grid w-full gap-6 bg-card p-6 md:w-[600px] lg:w-[800px] md:grid-cols-[.75fr_1fr] rounded-lg">
-                    <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                      <Image
-                        src="https://placehold.co/600x800.png"
-                        alt="Projects"
-                        data-ai-hint="project portfolio"
-                        fill
-                        className="object-cover"
-                      />
+                  <div className="w-full p-6 lg:w-[800px] xl:w-[1000px]">
+                    <div className="grid w-full gap-6 bg-card p-6 md:grid-cols-[.75fr_1fr] rounded-lg">
+                      <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                        <Image
+                          src="https://placehold.co/600x800.png"
+                          alt="Projects"
+                          data-ai-hint="project portfolio"
+                          fill
+                          className="object-cover"
+                        />
+                      </div>
+                      <ul className="grid grid-cols-2 gap-4">
+                        {projectsComponents.map((component) => (
+                          <ListItem
+                            key={component.title}
+                            title={component.title}
+                            href={component.href}
+                          >
+                            {component.description}
+                          </ListItem>
+                        ))}
+                      </ul>
                     </div>
-                    <ul className="grid grid-cols-2 gap-4">
-                      {projectsComponents.map((component) => (
-                        <ListItem
-                          key={component.title}
-                          title={component.title}
-                          href={component.href}
-                        >
-                          {component.description}
-                        </ListItem>
-                      ))}
-                    </ul>
                   </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
