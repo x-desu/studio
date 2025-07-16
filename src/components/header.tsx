@@ -81,9 +81,9 @@ export default function Header() {
           </span>
         </Link>
         
-        <div className="hidden flex-1 items-center justify-center lg:flex">
+        <div className="hidden flex-1 items-center justify-start md:flex">
           <NavigationMenu>
-            <NavigationMenuList>
+            <NavigationMenuList data-radix-viewport-width="100vw">
               <NavigationMenuItem>
                 <Link href="#home" legacyBehavior passHref>
                   <NavigationMenuLink className={navigationMenuTriggerStyle()}>
@@ -93,30 +93,28 @@ export default function Header() {
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
-                <NavigationMenuContent>
-                  <div className="left-0 top-0 w-full bg-transparent">
-                      <div className="mx-auto w-full max-w-7xl px-4">
-                        <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
-                          <ul className="grid grid-cols-2 gap-4">
-                            {servicesComponents.map((component) => (
-                              <ListItem
-                                key={component.title}
-                                title={component.title}
-                                href={component.href}
-                              >
-                                {component.description}
-                              </ListItem>
-                            ))}
-                          </ul>
-                          <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                            <Image
-                              src="https://placehold.co/800x600.png"
-                              alt="Services"
-                              data-ai-hint="digital services"
-                              fill
-                              className="object-cover"
-                            />
-                          </div>
+                <NavigationMenuContent className="left-0 top-0 w-full">
+                  <div className="container mx-auto max-w-7xl">
+                      <div className="grid w-full gap-6 rounded-lg bg-card p-6 shadow-lg sm:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                        <ul className="grid grid-cols-2 gap-4">
+                          {servicesComponents.map((component) => (
+                            <ListItem
+                              key={component.title}
+                              title={component.title}
+                              href={component.href}
+                            >
+                              {component.description}
+                            </ListItem>
+                          ))}
+                        </ul>
+                        <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                          <Image
+                            src="https://placehold.co/800x600.png"
+                            alt="Services"
+                            data-ai-hint="digital services"
+                            fill
+                            className="object-cover"
+                          />
                         </div>
                       </div>
                   </div>
@@ -124,33 +122,31 @@ export default function Header() {
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
-                <NavigationMenuContent>
-                  <div className="left-0 top-0 w-full bg-transparent">
-                    <div className="mx-auto w-full max-w-7xl px-4">
-                        <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
-                          <ul className="grid grid-cols-2 gap-4">
-                            {projectsComponents.map((component) => (
-                              <ListItem
-                                key={component.title}
-                                title={component.title}
-                                href={component.href}
-                              >
-                                {component.description}
-                              </ListItem>
-                            ))}
-                          </ul>
-                           <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                            <Image
-                              src="https://placehold.co/800x600.png"
-                              alt="Projects"
-                              data-ai-hint="project portfolio"
-                              fill
-                              className="object-cover"
-                            />
-                          </div>
+                <NavigationMenuContent className="left-0 top-0 w-full">
+                  <div className="container mx-auto max-w-7xl">
+                      <div className="grid w-full gap-6 rounded-lg bg-card p-6 shadow-lg sm:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
+                        <ul className="grid grid-cols-2 gap-4">
+                          {projectsComponents.map((component) => (
+                            <ListItem
+                              key={component.title}
+                              title={component.title}
+                              href={component.href}
+                            >
+                              {component.description}
+                            </ListItem>
+                          ))}
+                        </ul>
+                         <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                          <Image
+                            src="https://placehold.co/800x600.png"
+                            alt="Projects"
+                            data-ai-hint="project portfolio"
+                            fill
+                            className="object-cover"
+                          />
                         </div>
                       </div>
-                  </div>
+                    </div>
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
@@ -165,7 +161,7 @@ export default function Header() {
         </div>
 
 
-        <div className="lg:hidden">
+        <div className="md:hidden">
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
