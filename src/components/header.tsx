@@ -67,7 +67,7 @@ const projectsComponents: { title: string; href: string; description: string }[]
 export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container relative mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-6">
+      <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-6">
         <Link href="#home" className="mr-6 flex items-center space-x-2">
           <Logo className="h-6 w-6 text-primary" />
           <span className="hidden font-bold sm:inline-block">
@@ -86,54 +86,58 @@ export default function Header() {
             <NavigationMenuItem>
               <NavigationMenuTrigger>Services</NavigationMenuTrigger>
               <NavigationMenuContent>
-                <div className="grid w-full grid-cols-1 gap-6 p-6 md:grid-cols-[1fr_2fr]">
-                    <div className="relative h-full min-h-[250px] w-full overflow-hidden rounded-md">
-                        <Image
-                            src="https://placehold.co/600x800.png"
-                            alt="Services"
-                            data-ai-hint="digital services"
-                            fill
-                            className="object-cover"
-                        />
+                <div className="container mx-auto max-w-7xl">
+                    <div className="grid w-full grid-cols-1 gap-6 p-6 md:grid-cols-[1fr_2fr]">
+                        <div className="relative h-full min-h-[250px] w-full overflow-hidden rounded-md">
+                            <Image
+                                src="https://placehold.co/600x800.png"
+                                alt="Services"
+                                data-ai-hint="digital services"
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                    <ul className="grid grid-cols-2 gap-4">
+                        {servicesComponents.map((component) => (
+                        <ListItem
+                            key={component.title}
+                            title={component.title}
+                            href={component.href}
+                        >
+                            {component.description}
+                        </ListItem>
+                        ))}
+                    </ul>
                     </div>
-                  <ul className="grid grid-cols-2 gap-4">
-                    {servicesComponents.map((component) => (
-                      <ListItem
-                        key={component.title}
-                        title={component.title}
-                        href={component.href}
-                      >
-                        {component.description}
-                      </ListItem>
-                    ))}
-                  </ul>
                 </div>
               </NavigationMenuContent>
             </NavigationMenuItem>
             <NavigationMenuItem>
               <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
               <NavigationMenuContent>
-                <div className="grid w-full grid-cols-1 gap-6 p-6 md:grid-cols-[1fr_2fr]">
-                    <div className="relative h-full min-h-[250px] w-full overflow-hidden rounded-md">
-                        <Image
-                            src="https://placehold.co/600x800.png"
-                            alt="Projects"
-                            data-ai-hint="project portfolio"
-                            fill
-                            className="object-cover"
-                        />
+                <div className="container mx-auto max-w-7xl">
+                    <div className="grid w-full grid-cols-1 gap-6 p-6 md:grid-cols-[1fr_2fr]">
+                        <div className="relative h-full min-h-[250px] w-full overflow-hidden rounded-md">
+                            <Image
+                                src="https://placehold.co/600x800.png"
+                                alt="Projects"
+                                data-ai-hint="project portfolio"
+                                fill
+                                className="object-cover"
+                            />
+                        </div>
+                    <ul className="grid grid-cols-2 gap-4">
+                        {projectsComponents.map((component) => (
+                        <ListItem
+                            key={component.title}
+                            title={component.title}
+                            href={component.href}
+                        >
+                            {component.description}
+                        </ListItem>
+                        ))}
+                    </ul>
                     </div>
-                  <ul className="grid grid-cols-2 gap-4">
-                    {projectsComponents.map((component) => (
-                      <ListItem
-                        key={component.title}
-                        title={component.title}
-                        href={component.href}
-                      >
-                        {component.description}
-                      </ListItem>
-                    ))}
-                  </ul>
                 </div>
               </NavigationMenuContent>
             </NavigationMenuItem>
