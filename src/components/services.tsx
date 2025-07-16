@@ -3,6 +3,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Code, Palette, Cloud, TrendingUp } from "lucide-react";
 import { motion } from "framer-motion";
+import { useState } from "react";
 
 const services = [
   {
@@ -50,6 +51,8 @@ const itemVariants = {
 };
 
 export default function Services() {
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+
   return (
     <motion.section
       id="services"
@@ -75,9 +78,16 @@ export default function Services() {
         <motion.div
           className="mx-auto grid max-w-sm items-stretch gap-8 pt-12 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-4"
           variants={sectionVariants}
+          onMouseLeave={() => setHoveredIndex(null)}
         >
           {services.map((service, index) => (
-            <motion.div key={index} variants={itemVariants}>
+            <motion.div
+              key={index}
+              variants={itemVariants}
+              onMouseEnter={() => setHoveredIndex(index)}
+              animate={{ opacity: hoveredIndex !== null && hoveredIndex !== index ? 0.5 : 1 }}
+              transition={{ duration: 0.3 }}
+            >
               <Card
                 className="flex flex-col h-full border-transparent bg-background/50 shadow-lg transition-transform duration-300 hover:-translate-y-2"
               >
