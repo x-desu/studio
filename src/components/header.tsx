@@ -95,17 +95,8 @@ export default function Header() {
                 <NavigationMenuTrigger>Services</NavigationMenuTrigger>
                 <NavigationMenuContent>
                   <div className="left-0 top-0 w-full bg-transparent">
-                      <div className="mx-auto w-full max-w-7xl p-4">
-                        <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
-                          <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                            <Image
-                              src="https://placehold.co/600x800.png"
-                              alt="Services"
-                              data-ai-hint="digital services"
-                              fill
-                              className="object-cover"
-                            />
-                          </div>
+                      <div className="mx-auto w-full max-w-7xl px-4">
+                        <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
                           <ul className="grid grid-cols-2 gap-4">
                             {servicesComponents.map((component) => (
                               <ListItem
@@ -117,6 +108,15 @@ export default function Header() {
                               </ListItem>
                             ))}
                           </ul>
+                          <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                            <Image
+                              src="https://placehold.co/800x600.png"
+                              alt="Services"
+                              data-ai-hint="digital services"
+                              fill
+                              className="object-cover"
+                            />
+                          </div>
                         </div>
                       </div>
                   </div>
@@ -125,18 +125,9 @@ export default function Header() {
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Projects</NavigationMenuTrigger>
                 <NavigationMenuContent>
-                   <div className="left-0 top-0 w-full bg-transparent">
-                    <div className="mx-auto w-full max-w-7xl p-4">
-                        <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-[.75fr_1fr]">
-                          <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
-                            <Image
-                              src="https://placehold.co/600x800.png"
-                              alt="Projects"
-                              data-ai-hint="project portfolio"
-                              fill
-                              className="object-cover"
-                            />
-                          </div>
+                  <div className="left-0 top-0 w-full bg-transparent">
+                    <div className="mx-auto w-full max-w-7xl px-4">
+                        <div className="grid w-full gap-6 rounded-lg bg-card p-6 md:grid-cols-2 lg:grid-cols-[1fr_0.75fr]">
                           <ul className="grid grid-cols-2 gap-4">
                             {projectsComponents.map((component) => (
                               <ListItem
@@ -148,6 +139,15 @@ export default function Header() {
                               </ListItem>
                             ))}
                           </ul>
+                           <div className="relative h-full min-h-[300px] w-full overflow-hidden rounded-xl">
+                            <Image
+                              src="https://placehold.co/800x600.png"
+                              alt="Projects"
+                              data-ai-hint="project portfolio"
+                              fill
+                              className="object-cover"
+                            />
+                          </div>
                         </div>
                       </div>
                   </div>
@@ -205,7 +205,7 @@ const ListItem = React.forwardRef<
         <a
           ref={ref}
           className={cn(
-            "flex h-full w-full select-none flex-col justify-end rounded-lg bg-card p-4 no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground",
+            "flex h-full w-full select-none flex-col justify-end rounded-lg bg-background p-4 no-underline outline-none transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground",
             className
           )}
           {...props}
