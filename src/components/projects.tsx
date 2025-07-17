@@ -27,7 +27,7 @@ const projects = [
     description:
       "Developed a scalable e-commerce solution with custom features, payment gateway integration, and an intuitive product management system.",
     image: "https://placehold.co/600x400.png",
-    aiHint: "ecommerce platform",
+    aiHint: "online store",
     link: "#",
   },
   {
@@ -35,7 +35,7 @@ const projects = [
     description:
       "Built a multi-tenant SaaS application from the ground up, featuring a complex dashboard, data visualization, and user role management.",
     image: "https://placehold.co/600x400.png",
-    aiHint: "saas dashboard",
+    aiHint: "analytics dashboard",
     link: "#",
   },
 ];
