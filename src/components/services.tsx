@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -79,16 +78,9 @@ export default function Services() {
         <motion.div
           className="mx-auto grid max-w-sm items-stretch gap-8 pt-12 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-4"
           variants={sectionVariants}
-          onMouseLeave={() => setHoveredIndex(null)}
         >
           {services.map((service, index) => (
-            <motion.div
-              key={index}
-              variants={itemVariants}
-              onMouseEnter={() => setHoveredIndex(index)}
-              animate={{ opacity: hoveredIndex !== null && hoveredIndex !== index ? 0.5 : 1 }}
-              transition={{ duration: 0.3 }}
-            >
+            <motion.div key={index} variants={itemVariants}>
               <Card
                 className="flex flex-col h-full border-transparent bg-background/50 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10"
               >
@@ -98,7 +90,7 @@ export default function Services() {
                 </CardHeader>
                 <CardContent className="flex-1 text-center text-sm text-muted-foreground">
                   {service.description}
-                </Content>
+                </CardContent>
               </Card>
             </motion.div>
           ))}
