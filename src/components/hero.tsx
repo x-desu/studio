@@ -1,6 +1,9 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
@@ -8,15 +11,21 @@ export default function Hero() {
       id="home"
       className="relative h-[80vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden"
     >
-      <Image
-        src="/assets/hero-background.jpg"
-        alt="Earth from space at night"
-        data-ai-hint="earth space"
-        fill
-        className="object-cover"
-        priority
-      />
-      <div className="absolute inset-0 bg-black/50" />
+      <motion.div
+        className="absolute inset-0"
+        animate={{ scale: 1.1 }}
+        transition={{ duration: 15, ease: "linear", repeat: Infinity, repeatType: "mirror" }}
+      >
+        <Image
+          src="/assets/hero.jpg"
+          alt="Earth from space at night"
+          data-ai-hint="earth space"
+          fill
+          className="object-cover"
+          priority
+        />
+      </motion.div>
+      <div className="absolute inset-0 bg-black/40" />
       <div className="relative z-10 container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center space-y-6">
           <h1 className="text-4xl font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl animate-fade-in-up">
