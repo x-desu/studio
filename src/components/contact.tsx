@@ -106,8 +106,8 @@ export default function Contact() {
             <div className="space-y-2">
               <div className="flex items-center gap-2">
                 <Mail className="h-5 w-5 text-primary" />
-                <a href="mailto:asbaetech@gmail.com" className="hover:underline">
-                  asbaetech@gmail.com
+                <a href="mailto:hello@asbaetech.com" className="hover:underline">
+                  hello@asbaetech.com
                 </a>
               </div>
               <div className="flex items-center gap-2">

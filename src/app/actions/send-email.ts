@@ -24,7 +24,7 @@ export async function sendEmail(formData: FormData) {
   try {
     const data = await resend.emails.send({
       from: 'onboarding@resend.dev',
-      to: 'asbaetech@gmail.com',
+      to: 'hello@asbaetech.com',
       reply_to: email,
       subject: `New message from ${name} via your portfolio`,
       html: `<p>You have a new message from <strong>${name}</strong> (${email}):</p><p>${message}</p>`,
