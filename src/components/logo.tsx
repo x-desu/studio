@@ -2,11 +2,11 @@ import Image from "next/image";
 
 const Logo = ({ className }: { className?: string }) => (
   <Image
-    src="/assets/logo.png"
+    src="/assets/logo4.png"
     alt="Asbae Logo"
-    width={100}
-    height={100}
-    className={className}
+    width={120}
+    height={120}
+    className={`${className} rounded-full drop-shadow-lg shadow-2xl shadow-primary/30`}
     data-ai-hint="logo"
   />
 );
