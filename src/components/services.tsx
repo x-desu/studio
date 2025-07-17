@@ -82,7 +82,7 @@ export default function Services() {
           {services.map((service, index) => (
             <motion.div key={index} variants={itemVariants}>
               <Card
-                className="flex flex-col h-full border-transparent bg-background/50 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10"
+                className="flex h-full flex-col border-transparent bg-background/50 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10"
               >
                 <CardHeader className="flex flex-col items-center text-center">
                   {service.icon}

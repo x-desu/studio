@@ -17,7 +17,7 @@ export default function Hero() {
         transition={{ duration: 15, ease: "linear", repeat: Infinity, repeatType: "mirror" }}
       >
         <Image
-          src="/assets/hero.jpg"
+          src="/assets/hero3.png"
           alt="Earth from space at night with Asbae logo overlay"
           data-ai-hint="earth space"
           fill
