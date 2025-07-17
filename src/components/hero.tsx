@@ -9,9 +9,9 @@ export default function Hero() {
       className="relative h-[80vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden"
     >
       <Image
-        src="https://placehold.co/1920x1080.png"
-        alt="Abstract background"
-        data-ai-hint="abstract technology"
+        src="/assets/hero-background.jpg"
+        alt="Earth from space at night"
+        data-ai-hint="earth space"
         fill
         className="object-cover"
         priority
