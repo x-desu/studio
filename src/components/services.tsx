@@ -89,7 +89,7 @@ export default function Services() {
               transition={{ duration: 0.3 }}
             >
               <Card
-                className="flex flex-col h-full border-transparent bg-background/50 shadow-lg transition-transform duration-300 hover:-translate-y-2"
+                className="flex flex-col h-full border-transparent bg-background/50 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10"
               >
                 <CardHeader className="flex flex-col items-center text-center">
                   {service.icon}
@@ -97,7 +97,7 @@ export default function Services() {
                 </CardHeader>
                 <CardContent className="flex-1 text-center text-sm text-muted-foreground">
                   {service.description}
-                </CardContent>
+                </Content>
               </Card>
             </motion.div>
           ))}
