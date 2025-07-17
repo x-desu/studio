@@ -18,7 +18,7 @@ export default function Hero() {
       >
         <Image
           src="/assets/hero.jpg"
-          alt="Earth from space at night"
+          alt="Earth from space at night with Asbae logo overlay"
           data-ai-hint="earth space"
           fill
           className="object-cover"
