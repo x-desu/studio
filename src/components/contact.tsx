@@ -71,7 +71,7 @@ export default function Contact() {
 
     if (result.success) {
       toast({
-        title: "Message Sent!",
+        title: "Message Sent! 👋",
         description: "Thanks for reaching out. We'll get back to you soon.",
       });
       form.reset();
