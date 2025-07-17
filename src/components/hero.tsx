@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative h-[80vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden"
+      className="relative h-[75vh] min-h-[550px] w-full flex items-center justify-center text-center text-white overflow-hidden"
     >
       <motion.div
         className="absolute inset-0"
@@ -17,7 +17,7 @@ export default function Hero() {
         transition={{ duration: 15, ease: "linear", repeat: Infinity, repeatType: "mirror" }}
       >
         <Image
-          src="/assets/hero3.png"
+          src="/assets/hero.jpg"
           alt="Earth from space at night with Asbae logo overlay"
           data-ai-hint="earth space"
           fill
