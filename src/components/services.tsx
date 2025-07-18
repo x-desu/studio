@@ -56,7 +56,7 @@ export default function Services() {
   return (
     <motion.section
       id="services"
-      className="w-full py-12 md:py-24 lg:py-40 bg-card"
+      className="w-full py-12 md:py-24 lg:py-32 bg-card"
       variants={sectionVariants}
       initial="hidden"
       whileInView="visible"
@@ -84,11 +84,11 @@ export default function Services() {
               <Card
                 className="flex h-full flex-col border-transparent bg-background/50 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10"
               >
-                <CardHeader className="flex flex-col items-center text-center">
+                <CardHeader className="flex flex-col items-center text-center p-8">
                   {service.icon}
                   <CardTitle className="mt-4">{service.title}</CardTitle>
                 </CardHeader>
-                <CardContent className="flex-1 text-center text-sm text-muted-foreground">
+                <CardContent className="flex-1 text-center text-sm text-muted-foreground p-6 pt-0">
                   {service.description}
                 </CardContent>
               </Card>
