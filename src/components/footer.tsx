@@ -5,7 +5,7 @@ import Logo from "./logo";
 export default function Footer() {
   return (
     <footer className="w-full bg-card text-card-foreground">
-      <div className="container mx-auto flex flex-col items-center justify-between gap-6 px-4 py-8 md:flex-row md:px-6">
+      <div className="container mx-auto flex flex-col items-center justify-between gap-6 px-4 py-8 md:flex-row sm:px-6 md:px-8">
         <div className="flex items-center gap-2">
           <Logo className="h-8 w-8" />
           <span className="text-lg font-semibold">Asbae</span>
@@ -43,7 +43,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t">
-        <div className="container mx-auto px-4 py-4 text-center text-sm text-muted-foreground md:px-6">
+        <div className="container mx-auto px-4 py-4 text-center text-sm text-muted-foreground sm:px-6 md:px-8">
           © {new Date().getFullYear()} Asbae. All rights reserved.
         </div>
       </div>

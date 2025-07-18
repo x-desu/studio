@@ -26,7 +26,7 @@ export default function Hero() {
         />
       </motion.div>
       <div className="absolute inset-0 bg-black/40" />
-      <div className="relative z-10 container mx-auto px-4 md:px-6">
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 md:px-8">
         <div className="flex flex-col items-center space-y-6">
           <h1 className="text-4xl font-extrabold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl animate-fade-in-up">
             Transforming Ideas into Digital Realities
