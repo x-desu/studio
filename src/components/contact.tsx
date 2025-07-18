@@ -93,7 +93,7 @@ export default function Contact() {
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
     >
-      <div className="container mx-auto px-4 sm:px-6 md:px-8">
+      <div className="container mx-auto px-4 sm:px-8 lg:px-16 xl:px-24">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-24">
           <div className="space-y-4">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">
