@@ -110,7 +110,7 @@ export default function Header() {
                     </ul>
                     <div className="relative mt-4 h-full min-h-[200px] w-full overflow-hidden rounded-xl lg:mt-0 lg:min-h-[300px]">
                       <Image
-                        src="https://placehold.co/800x600.png"
+                        src="/assets/hero.png"
                         alt="Services"
                         data-ai-hint="digital services"
                         fill
@@ -137,7 +137,7 @@ export default function Header() {
                     </ul>
                       <div className="relative mt-4 h-full min-h-[200px] w-full overflow-hidden rounded-xl lg:mt-0 lg:min-h-[300px]">
                       <Image
-                        src="https://placehold.co/800x600.png"
+                        src="/assets/recent2.png"
                         alt="Projects"
                         data-ai-hint="project portfolio"
                         fill

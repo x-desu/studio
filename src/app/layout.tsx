@@ -8,8 +8,42 @@ import { Inter } from "next/font/google";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Asbae",
-  description: "Modern, responsive, and powerful web applications.",
+  title: "Asbae - Transforming Ideas into Digital Realities",
+  description: "We build modern, responsive, and powerful web applications designed to elevate your business and engage your audience.",
+  keywords: ["web development", "react", "nextjs", "ui/ux design", "cloud solutions", "seo"],
+  openGraph: {
+    title: "Asbae - Transforming Ideas into Digital Realities",
+    description: "Modern, responsive, and powerful web applications.",
+    url: "https://asbae.com", // Replace with your actual domain
+    siteName: "Asbae",
+    images: [
+      {
+        url: "/assets/hero3.png", // Assuming this is your opengraph image
+        width: 1200,
+        height: 630,
+        alt: "Asbae - Digital Innovation",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Asbae - Transforming Ideas into Digital Realities",
+    description: "Modern, responsive, and powerful web applications.",
+    images: ["/assets/hero3.png"], // Assuming this is your twitter card image
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({
