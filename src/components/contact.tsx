@@ -116,6 +116,12 @@ export default function Contact() {
                   9753498392
                 </a>
               </div>
+              <div className="flex items-center gap-2">
+                <Phone className="h-5 w-5 text-primary" />
+                <a href="tel:8075198043" className="hover:underline">
+                  8075198043
+                </a>
+              </div>
             </div>
           </div>
           <Form {...form}>

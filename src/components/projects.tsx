@@ -18,7 +18,7 @@ const projects = [
     title: "Corporate Website Redesign",
     description:
       "A complete overhaul of a legacy corporate website, focusing on modern UI/UX principles, performance, and mobile-first responsiveness.",
-    image: "https://placehold.co/600x400.png",
+    image: "/assets/recent1.png",
     aiHint: "corporate website",
     link: "#",
   },
@@ -26,7 +26,7 @@ const projects = [
     title: "E-commerce Platform",
     description:
       "Developed a scalable e-commerce solution with custom features, payment gateway integration, and an intuitive product management system.",
-    image: "https://placehold.co/600x400.png",
+    image: "/assets/recent2.png",
     aiHint: "online store",
     link: "#",
   },
@@ -34,7 +34,7 @@ const projects = [
     title: "SaaS Application",
     description:
       "Built a multi-tenant SaaS application from the ground up, featuring a complex dashboard, data visualization, and user role management.",
-    image: "https://placehold.co/600x400.png",
+    image: "/assets/recent3.png",
     aiHint: "analytics dashboard",
     link: "#",
   },
