@@ -1,4 +1,3 @@
-
 "use client";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -57,7 +56,7 @@ export default function Services() {
   return (
     <motion.section
       id="services"
-      className="w-full py-12 md:py-24 lg:py-32 bg-card"
+      className="w-full py-12 md:py-24 lg:py-40 bg-card"
       variants={sectionVariants}
       initial="hidden"
       whileInView="visible"
