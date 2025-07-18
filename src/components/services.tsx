@@ -3,7 +3,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Code, Palette, Cloud, TrendingUp } from "lucide-react";
 import { motion } from "framer-motion";
-import { useState } from "react";
 
 const services = [
   {
@@ -51,8 +50,6 @@ const itemVariants = {
 };
 
 export default function Services() {
-  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
-
   return (
     <motion.section
       id="services"
@@ -83,6 +80,7 @@ export default function Services() {
             <motion.div key={index} variants={itemVariants}>
               <Card
                 className="flex h-full flex-col border-transparent bg-background/50 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary/10"
+                style={{ minHeight: '350px' }}
               >
                 <CardHeader className="flex flex-col items-center text-center p-8">
                   {service.icon}
